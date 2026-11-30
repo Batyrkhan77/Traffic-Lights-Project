@@ -47,7 +47,6 @@ def decide(counts, current, last_switch, now):
 
 
 def send_line(conn, obj):
-    """Отправляет одну JSON-строку клиенту. Возвращает False, если связь потеряна."""
     try:
         conn.sendall((json.dumps(obj) + "\n").encode("utf-8"))
         return True

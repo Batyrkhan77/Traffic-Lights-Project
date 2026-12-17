@@ -57,7 +57,7 @@ def pick_side(counts):
     a, b = SIDES
     if counts[a] == counts[b]:
         return None
-    fewer = a if counts[a] < counts[b] else b
+    fewer = a if counts[a] > counts[b] else b
     more = b if fewer == a else a
     return fewer if GREEN_FOR == "fewer" else more
 
